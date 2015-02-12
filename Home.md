@@ -1,1 +1,6 @@
-![](https://github.com/sefakilic/coursera-repdata/blob/master/project1/figure/unnamed-chunk-1.png?raw=true)Welcome to the RepData_PeerAssessment1 wiki!
+![](https://github.com/sefakilic/coursera-repdata/blob/master/project1/figure/unnamed-chunk-1.png?raw=true)
+![](https://github.com/sefakilic/coursera-repdata/blob/master/project1/figure/unnamed-chunk-2.png?raw=true)
+![](https://github.com/sefakilic/coursera-repdata/blob/master/project1/figure/unnamed-chunk-4.png?raw=true)
+![](https://github.com/sefakilic/coursera-repdata/blob/master/project1/figure/unnamed-chunk-5.png?raw=true)
+![](https://github.com/sefakilic/coursera-repdata/blob/master/project1/figure/unnamed-chunk-6.png?raw=true)
+![](https://github.com/sefakilic/coursera-repdata/blob/master/project1/figure/unnamed-chunk-7.png?raw=true)
